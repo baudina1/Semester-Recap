@@ -173,3 +173,7 @@ h1, h2, h3 { font-family: var(--display); margin: 0; }
   .question { font-size: 22px; }
   .result-score { font-size: 64px; }
 }
+
+/* Share button + session intro */
+.share-note { font-size: 14px; color: var(--yellow); min-height: 20px; }
+.quiz-intro { margin: 0; font-size: 17px; color: var(--muted); max-width: 640px; }

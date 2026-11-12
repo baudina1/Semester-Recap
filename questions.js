@@ -1,7 +1,10 @@
-// Quiz questions, one list per session.
-// To add a session: add a new key here, then copy launchlab.html
-// and change data-session="launchlab" to the new key.
+// Question banks, one list per session.
+// Each quiz page picks QUIZ_LENGTH questions at random from its bank.
+// A bank with exactly QUIZ_LENGTH questions just plays them in a random order.
+window.QUIZ_LENGTH = 8;
+
 window.QUIZZES = {
+
   launchlab: [
     { q: "Which tool lets you design your site's look without writing code?",
       choices: ["Claude Code", "Claude Design", "Vercel", "GitHub"], answer: 1,
@@ -27,5 +30,71 @@ window.QUIZZES = {
     { q: "What does Supabase add to your site?",
       choices: ["Hosting", "A design tool", "User accounts and a database", "Version control"], answer: 2,
       why: "Without a backend, your site forgets everyone once the tab closes." }
+  ],
+
+  yellowpages: [
+    // Guest session: Yellow Pages Singapore, building an AI marketing team
+    { q: "Why is building an AI marketing team \"a people problem, not a tool problem\"?",
+      choices: ["AI tools are still too expensive", "Culture, managers and talent practices explain 67% of the impact people get from AI", "Most marketers refuse to use AI", "The tools don't work in Singapore"], answer: 1,
+      why: "Individual skills explain only 32% of the impact. Culture, managers and talent practices matter far more." },
+    { q: "96% of CMOs say they are transforming end to end with AI. How many actually run campaigns with connected agents?",
+      choices: ["About 8%", "About 42%", "About 70%", "About 96%"], answer: 0,
+      why: "Big claims, small change: 42% still use GenAI mainly as a task helper, and only about 8% run connected agents." },
+    { q: "What share of marketers get formal AI training at work?",
+      choices: ["12%", "32%", "62%", "86%"], answer: 1,
+      why: "Only 32% get formal training, and 62% say the lack of training holds them back." },
+    { q: "In Singapore, 86% of workers use AI at work. How many had AI training in the past year?",
+      choices: ["15%", "37%", "68%", "86%"], answer: 1,
+      why: "Usage is far ahead of training: 86% use AI, only 37% were trained in the past year." },
+    { q: "How did AI adoption by Singapore SMEs compare with large firms in 2025?",
+      choices: ["SMEs were ahead of large firms", "Both were around 70%", "SMEs rose to 23.4%, large firms were at 70.4%", "SMEs had not started using AI"], answer: 2,
+      why: "SME adoption jumped from 4.2% (2023) to 23.4% (2025), but large firms are still far ahead at 70.4%." },
+    { q: "CMOs now put 15.3% of marketing budgets into AI. What's the problem?",
+      choices: ["It's too little to matter", "Only 30% have the processes and skills to scale it", "The money goes only to IT", "Agencies keep the budget"], answer: 1,
+      why: "Money before readiness: the budget is there, the processes and skills often aren't." },
+    { q: "In a \"hub + spokes\" team, what stays in the central hub?",
+      choices: ["All creative work", "AI governance, data and risk", "Every marketer's daily tasks", "Social media posting"], answer: 1,
+      why: "The hub owns governance, data and risk; AI skills are embedded in each marketing team (the spokes)." },
+    { q: "What does \"pods, not channels\" mean?",
+      choices: ["One team per social network", "Small agile teams built around business goals or customer segments", "Outsourcing everything to agencies", "Working only with podcasts"], answer: 1,
+      why: "75% of CMOs are moving to small pods organised around goals or segments instead of channels." },
+    { q: "What does a GEO/AEO specialist do?",
+      choices: ["Manages the office", "Makes sure the brand is found in AI answers", "Buys TV ads", "Writes the company's code"], answer: 1,
+      why: "GEO/AEO is about being found in generative AI answers, the new starting point for many searches." },
+    { q: "Being an \"agent boss\" means…",
+      choices: ["Letting AI agents decide everything", "Each marketer builds, delegates to and manages AI agents, treated like staff", "Only managers can use AI", "Hiring a boss for the AI team"], answer: 1,
+      why: "Agents get an identity, permissions and a review cycle, just like staff." },
+    { q: "Which skill matters most in an AI marketing team?",
+      choices: ["Typing speed", "Checking AI output", "Graphic design", "Cold calling"], answer: 1,
+      why: "Checking AI output (50%) and critical thinking (46%) top the list, ahead of AI literacy and data fluency." },
+    { q: "What is the first step of the 6-step roadmap?",
+      choices: ["Buy the best AI tools", "Map the work: every marketing activity and the systems behind it", "Hire an AI engineer", "Measure results"], answer: 1,
+      why: "Map the work → group into agent jobs → redesign → start small → upskill and govern → measure." },
+    { q: "What does \"redesign, don't bolt on\" mean?",
+      choices: ["Add AI on top of the old workflow", "Rebuild the workflow with clear human checkpoints", "Change the brand's logo", "Replace every employee with AI"], answer: 1,
+      why: "Only 21% of companies have redesigned a workflow, yet it's the biggest driver of profit impact." },
+    { q: "Who should own AI governance in a marketing team?",
+      choices: ["Only the IT department", "The agency", "Marketing itself: managers model AI use and set policies, approvals and ownership", "Nobody, AI governs itself"], answer: 2,
+      why: "Upskill and govern: don't leave AI to IT or the agency." },
+    { q: "Why does the roadmap end with \"measure\"?",
+      choices: ["Fewer than 1 in 5 companies track clear KPIs, yet it matters most for value", "It's legally required", "AI can't be measured", "To decide who to fire"], answer: 0,
+      why: "Set clear KPIs from day one: it's what shows whether AI is creating value." },
+
+    // Same session, first part: managing media campaigns in the AI era
+    { q: "In a media team, who manages programmatic ad buying and optimises bids in real time?",
+      choices: ["The strategist", "The buyer", "The trader", "The manager"], answer: 2,
+      why: "The trader runs automated platforms; the buyer negotiates placements; the strategist sets the plan." },
+    { q: "What's the most important document in a media campaign?",
+      choices: ["The invoice", "The brief", "The final report", "The contract with the agency"], answer: 1,
+      why: "The brief sets objectives, budget, dates, audience and KPIs so every stakeholder works toward the same goal." },
+    { q: "When should a media team send a \"reverse brief\" to the client?",
+      choices: ["Never", "When the brief lacks clarity or they spot an opportunity outside it", "After the campaign ends", "Only when the budget doubles"], answer: 1,
+      why: "A reverse brief confirms the client's objectives, requirements and alignment before work starts." },
+    { q: "In the AI era, who decides the objectives, budget and big idea of a campaign?",
+      choices: ["The AI assistant", "The ad platform", "The team and the client: AI drafts, humans decide", "Whoever writes the prompt"], answer: 2,
+      why: "AI can stress-test a brief and find gaps, but the key decisions stay human." },
+    { q: "How many B2B buyers use AI chatbots during their buying journey (2026)?",
+      choices: ["14%", "41%", "62%", "94%"], answer: 3,
+      why: "GenAI search is now the starting point for B2B research, so brands must be findable in AI answers." }
   ]
 };
