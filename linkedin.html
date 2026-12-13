@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinkedIn quiz · Semester Recap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#FFC531"/><path d="M10 17l4 4 8-10" fill="none" stroke="#0F1B3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Semester Recap
+    </a>
+    <nav class="tabs" aria-label="Sessions">
+      <a class="tab" href="index.html">Home</a>
+      <a class="tab" href="launchlab.html">LaunchLab</a>
+      <a class="tab" href="yellowpages.html">Yellow Pages</a>
+      <a class="tab active" href="linkedin.html" aria-current="page">LinkedIn</a>
+      <a class="tab" href="cape.html">Cape.io</a>
+      <a class="tab" href="saatchi.html">M&amp;C Saatchi</a>
+      <a class="tab" href="tiktok.html">TikTok</a>
+    </nav>
+  </div>
+</header>
+
+<main class="quiz-main" data-session="linkedin">
+  <a class="back" href="index.html">
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    All sessions
+  </a>
+
+  <div class="quiz-title">
+    <span class="pill">13 Nov · LinkedIn</span>
+    <h1>Connect &amp; Influence Through LinkedIn</h1>
+    <p class="quiz-intro">With Cindy Leong, Head of Scaled Agency Growth, APAC at LinkedIn Marketing Solutions. 8 questions drawn at random from a bank of 27. Replay for a new set.</p>
+  </div>
+
+  <details class="speaker">
+    <summary>About the session &amp; key ideas</summary>
+    <div class="speaker-body">
+      <p>Cindy Leong leads LinkedIn's Scaled Agency team in APAC, helping independent agencies get more value from LinkedIn for their clients. Her session covered the LinkedIn ecosystem, audience strategy, brand strategy in the age of AI search, ad formats and learning resources.</p>
+      <h3>Key ideas</h3>
+      <ul class="ideas">
+        <li><strong>The ecosystem.</strong> 1.3B+ members, 427M+ in APAC. LinkedIn grew from a job site to a feed to an ecosystem of creators, video and executive thought leadership.</li>
+        <li><strong>B2B buying is complex.</strong> 86% of buyers have a “Day One” list and 92% buy from it. 40–60% of deals are lost to indecision, not competition.</li>
+        <li><strong>Four rules.</strong> Fear of messing up beats FOMO; sell buyability, not capability; reach the whole buying group; let customers sell for you.</li>
+        <li><strong>Digital-native buyers.</strong> More than 70% of B2B buyers are Millennials or Gen Z and expect ungated content, video and AI transparency.</li>
+        <li><strong>AI search runs on trust.</strong> 83% of AI-assisted searches end without a click. “LLMs shape what buyers see first, LinkedIn shapes what LLMs trust.”</li>
+        <li><strong>How to get cited.</strong> Original, educational, well-structured content from real experts, posted 2–3 times a week; long-form articles earn 6.5x more AI citations. Paid amplification powers the loop.</li>
+      </ul>
+      <p class="sources">Based on Cindy Leong's slides from 13 November 2026.</p>
+    </div>
+  </details>
+
+  <section class="quiz-card" id="quiz-card" aria-live="polite">
+    <div class="quiz-meta">
+      <span>Question <span id="q-num">1</span> of <span id="q-total">8</span></span>
+      <span>Score <span id="q-score">0</span></span>
+    </div>
+    <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+    <h2 class="question" id="question"></h2>
+    <div class="choices" id="choices"></div>
+    <div class="feedback" id="feedback" hidden>
+      <div class="feedback-box" id="feedback-box">
+        <strong id="feedback-title"></strong>
+        <span id="feedback-why"></span>
+      </div>
+      <button class="btn" type="button" id="next">Next question</button>
+    </div>
+  </section>
+
+  <section class="result" id="result" hidden aria-live="polite">
+    <span class="result-label">Your score</span>
+    <div class="result-score" id="final-score"></div>
+    <p id="final-msg"></p>
+    <div class="result-actions">
+      <button class="btn btn-yellow" type="button" id="replay">Play again</button>
+      <button class="btn btn-ghost" type="button" id="share">Share my score</button>
+      <a class="btn btn-ghost" href="index.html">All sessions</a>
+    </div>
+    <div class="share-note" id="share-note" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Built with Claude Design, Claude Code, GitHub and Vercel.</div>
+</footer>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cape.io quiz · Semester Recap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#FFC531"/><path d="M10 17l4 4 8-10" fill="none" stroke="#0F1B3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Semester Recap
+    </a>
+    <nav class="tabs" aria-label="Sessions">
+      <a class="tab" href="index.html">Home</a>
+      <a class="tab" href="launchlab.html">LaunchLab</a>
+      <a class="tab" href="yellowpages.html">Yellow Pages</a>
+      <a class="tab" href="linkedin.html">LinkedIn</a>
+      <a class="tab active" href="cape.html" aria-current="page">Cape.io</a>
+      <a class="tab" href="saatchi.html">M&amp;C Saatchi</a>
+      <a class="tab" href="tiktok.html">TikTok</a>
+    </nav>
+  </div>
+</header>
+
+<main class="quiz-main" data-session="cape">
+  <a class="back" href="index.html">
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    All sessions
+  </a>
+
+  <div class="quiz-title">
+    <span class="pill">27 Nov · Cape.io</span>
+    <h1>What we’re seeing in 2026, and what’s coming in 2027</h1>
+    <p class="quiz-intro">With Vitaliy Nechaev, Head of ASEAN at Cape.io. Questions come from his slides and from the Q&amp;A in class. 8 questions drawn at random from a bank of 25. Replay for a new set.</p>
+  </div>
+
+  <details class="speaker">
+    <summary>About the session &amp; key ideas</summary>
+    <div class="speaker-body">
+      <p>Vitaliy Nechaev is Head of ASEAN at Cape.io, a platform that helps brands create, personalise and publish ad creative at scale. His talk mixed career advice for young professionals in Asia with how AI is changing ad production. Part of the Q&amp;A was recorded in class.</p>
+      <h3>From his slides</h3>
+      <ul class="ideas">
+        <li><strong>Great ideas need scale.</strong> Cape.io builds templates once, connects them to live data feeds (products, prices, stock) and versions them for every market and channel. Claimed results: +30% ad performance, –70% manual production work.</li>
+        <li><strong>5 years = 5 jobs = 5x salary.</strong> Market rules change every 10 years, so keep learning and moving. When you're young, be in Asia.</li>
+        <li><strong>Business takes time.</strong> First contact in June 2027 can mean a $100,000 payment only in June 2028.</li>
+        <li><strong>Go where competition is thin.</strong> And your network is the only asset that follows you from job to job.</li>
+      </ul>
+      <h3>From the Q&amp;A</h3>
+      <ul class="ideas">
+        <li><strong>Watch your cash flow.</strong> Vendor registration with big brands can take 1–6 months, and payment even longer.</li>
+        <li><strong>Work for technology vendors.</strong> They win whichever brand wins. At top AI companies, a referral is almost essential.</li>
+        <li><strong>Network actively.</strong> Don't hide behind a friend at events; better still, organise events yourself, and pitch yourself as a young professional, not “just a student”.</li>
+        <li><strong>Copy, adapt, execute.</strong> Bring ideas that worked in the US, Europe or China to Asia, find your first paying customer, and sell bigger projects.</li>
+        <li><strong>Stand out with a niche and your personality.</strong> Like Shimano in bike brakes: a niche too small for giants is hard to take. People work with people.</li>
+      </ul>
+      <p class="sources">Based on Vitaliy Nechaev's slides and the Q&amp;A recorded in class on 27 November 2026.</p>
+    </div>
+  </details>
+
+  <section class="quiz-card" id="quiz-card" aria-live="polite">
+    <div class="quiz-meta">
+      <span>Question <span id="q-num">1</span> of <span id="q-total">8</span></span>
+      <span>Score <span id="q-score">0</span></span>
+    </div>
+    <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+    <h2 class="question" id="question"></h2>
+    <div class="choices" id="choices"></div>
+    <div class="feedback" id="feedback" hidden>
+      <div class="feedback-box" id="feedback-box">
+        <strong id="feedback-title"></strong>
+        <span id="feedback-why"></span>
+      </div>
+      <button class="btn" type="button" id="next">Next question</button>
+    </div>
+  </section>
+
+  <section class="result" id="result" hidden aria-live="polite">
+    <span class="result-label">Your score</span>
+    <div class="result-score" id="final-score"></div>
+    <p id="final-msg"></p>
+    <div class="result-actions">
+      <button class="btn btn-yellow" type="button" id="replay">Play again</button>
+      <button class="btn btn-ghost" type="button" id="share">Share my score</button>
+      <a class="btn btn-ghost" href="index.html">All sessions</a>
+    </div>
+    <div class="share-note" id="share-note" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Built with Claude Design, Claude Code, GitHub and Vercel.</div>
+</footer>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

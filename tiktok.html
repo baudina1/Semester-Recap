@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TikTok quiz · Semester Recap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#FFC531"/><path d="M10 17l4 4 8-10" fill="none" stroke="#0F1B3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Semester Recap
+    </a>
+    <nav class="tabs" aria-label="Sessions">
+      <a class="tab" href="index.html">Home</a>
+      <a class="tab" href="launchlab.html">LaunchLab</a>
+      <a class="tab" href="yellowpages.html">Yellow Pages</a>
+      <a class="tab" href="linkedin.html">LinkedIn</a>
+      <a class="tab" href="cape.html">Cape.io</a>
+      <a class="tab" href="saatchi.html">M&amp;C Saatchi</a>
+      <a class="tab active" href="tiktok.html" aria-current="page">TikTok</a>
+    </nav>
+  </div>
+</header>
+
+<main class="quiz-main" data-session="tiktok">
+  <a class="back" href="index.html">
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    All sessions
+  </a>
+
+  <div class="quiz-title">
+    <span class="pill">4 Dec · TikTok</span>
+    <h1>Inside TikTok</h1>
+    <p class="quiz-intro">With Yinren Peh, Head of Global Accounts – Asia Pacific, Middle East and Africa, TikTok. 8 questions drawn at random from a bank of 27. Replay for a new set.</p>
+  </div>
+
+  <details class="speaker">
+    <summary>About the session &amp; key ideas</summary>
+    <div class="speaker-body">
+      <p>Yinren Peh leads a team of account directors working with TikTok’s largest global advertisers in beauty, FMCG, F&amp;B, luxury, tech and media; L’Oréal is his biggest client. He previously worked at Facebook. His session covered why TikTok works, content and creators, TikTok Shop and AI.</p>
+      <h3>Key ideas</h3>
+      <ul class="ideas">
+        <li><strong>Full-funnel entertainment.</strong> Brand building, consideration and sales happen in one closed loop, and TikTok is a discovery platform, not a feed of people you already know.</li>
+        <li><strong>Creators are the lifeblood.</strong> Celebrities bring reach; community creators bring authenticity. Brands mix creator and brand content, about 70/30 (the “two-voice model”).</li>
+        <li><strong>Don’t follow a playbook.</strong> When every brand used the same formula, they all looked the same. Brief creators with a product experience and let them place it in trends.</li>
+        <li><strong>TikTok Shop.</strong> Second in Southeast Asian e-commerce, behind Shopee. Build hero SKUs, work with affiliates, livestream and bundle.</li>
+        <li><strong>AI with guardrails.</strong> AI content is labelled and screened. Insight stays human; AI makes everything faster. L’Oréal will never use AI-generated hair or skin.</li>
+      </ul>
+      <p class="sources">Based on the session recorded in class on 4 December 2026. Figures the speaker shared under NDA are not included.</p>
+    </div>
+  </details>
+
+  <section class="quiz-card" id="quiz-card" aria-live="polite">
+    <div class="quiz-meta">
+      <span>Question <span id="q-num">1</span> of <span id="q-total">8</span></span>
+      <span>Score <span id="q-score">0</span></span>
+    </div>
+    <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+    <h2 class="question" id="question"></h2>
+    <div class="choices" id="choices"></div>
+    <div class="feedback" id="feedback" hidden>
+      <div class="feedback-box" id="feedback-box">
+        <strong id="feedback-title"></strong>
+        <span id="feedback-why"></span>
+      </div>
+      <button class="btn" type="button" id="next">Next question</button>
+    </div>
+  </section>
+
+  <section class="result" id="result" hidden aria-live="polite">
+    <span class="result-label">Your score</span>
+    <div class="result-score" id="final-score"></div>
+    <p id="final-msg"></p>
+    <div class="result-actions">
+      <button class="btn btn-yellow" type="button" id="replay">Play again</button>
+      <button class="btn btn-ghost" type="button" id="share">Share my score</button>
+      <a class="btn btn-ghost" href="index.html">All sessions</a>
+    </div>
+    <div class="share-note" id="share-note" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Built with Claude Design, Claude Code, GitHub and Vercel.</div>
+</footer>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

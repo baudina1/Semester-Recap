@@ -177,3 +177,22 @@ h1, h2, h3 { font-family: var(--display); margin: 0; }
 /* Share button + session intro */
 .share-note { font-size: 14px; color: var(--yellow); min-height: 20px; }
 .quiz-intro { margin: 0; font-size: 17px; color: var(--muted); max-width: 640px; }
+
+/* Speaker profile (collapsible) */
+.speaker { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 0; }
+.speaker summary {
+  list-style: none; cursor: pointer; padding: 20px 24px; min-height: 44px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  font-family: var(--display); font-weight: 800; font-size: 20px;
+}
+.speaker summary::-webkit-details-marker { display: none; }
+.speaker summary::after { content: '+'; font-size: 26px; line-height: 1; color: var(--blue); }
+.speaker[open] summary::after { content: '–'; }
+.speaker-body { padding: 0 24px 24px; display: flex; flex-direction: column; gap: 16px; }
+.speaker-body p { margin: 0; color: var(--muted); }
+.speaker-body h3 { font-size: 17px; font-weight: 800; margin: 4px 0 0; }
+.ideas { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.ideas li { background: var(--chip); border-radius: 12px; padding: 12px 14px; color: #2B3760; }
+.ideas strong { color: var(--navy); }
+.sources { font-size: 13px; color: var(--muted-2); }
+.sources a { color: var(--muted-2); }
